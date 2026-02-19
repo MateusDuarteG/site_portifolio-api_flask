@@ -71,9 +71,27 @@ def index():
 # Rota para projetos
 
 
-@app.route('/projetos')
+@app.route("/projetos")
 def projetos():
-    return render_template('projetos.html')
+    projects = [
+        {
+            "title": "Portfólio Pessoal",
+            "description": "Site feito em Flask com Bootstrap",
+            "link": "https://github.com/MateusDuarteG/site_portfolio"
+        },
+        {
+            "title": "API Flask",
+            "description": "API simples para autenticação",
+            "link": "https://github.com/MateusDuarteG/api_flask"
+        },
+        {
+            "title": "Automação de Tarefas",
+            "description": "Scripts para automatizar processos",
+            "link": "https://github.com/MateusDuarteG/automacoes"
+        }
+    ]
+    return render_template("projetos.html", projects=projects)
+
 
 # Rota para contato (formulário)
 

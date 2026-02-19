@@ -11,16 +11,26 @@
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
 <body id="projetos">
-  <main>
-    <h2>Meus Projetos</h2>
-    <ul>
-      {% for project in projects %}
-        <li>
-          <strong>{{ project.title }}</strong> - {{ project.description }}
-          <a href="{{ project.link }}" target="_blank">Ver mais</a>
-        </li>
-      {% endfor %}
-    </ul>
-  </main>
+    <!-- Cabeçalho igual ao index -->
+    <header>
+        <h1>Mateus D Gomes - Desenvolvedor</h1>
+        <nav>
+            <a href="/">Início</a>
+            <a href="/projetos">Projetos</a>
+            <a href="/contato">Contato</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Meus Projetos</h2>
+        <ul>
+            {% for project in projects %}
+                <li>
+                    <strong>{{ project.title }}</strong> - {{ project.description }}
+                    <a href="{{ project.link }}" target="_blank">Ver mais</a>
+                </li>
+            {% endfor %}
+        </ul>
+    </main>
 </body>
 </html>
