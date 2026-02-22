@@ -5,6 +5,10 @@ import os
 
 app = Flask(__name__)
 
+load_dotenv()
+print(os.getenv("MAIL_USERNAME"))
+print(os.getenv("MAIL_PASSWORD"))
+
 # Configurações de e-mail usando variáveis de ambiente
 app.config['MAIL_USERNAME'] = os.getenv('MAIL_USERNAME')
 app.config['MAIL_PASSWORD'] = os.getenv('MAIL_PASSWORD')
